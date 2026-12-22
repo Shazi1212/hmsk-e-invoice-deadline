@@ -4,6 +4,8 @@ Businesses in Germany have to receive e-invoices since 2025 and send them from 2
 
 **Use it free:** https://hmsk.life/tools/e-invoice-deadline/
 
+[![E-Invoice Deadline Checker: screenshot](https://hmsk.life/assets/images/tools/e-invoice-deadline.png)](https://hmsk.life/tools/e-invoice-deadline/)
+
 ## What it does
 
 - Asks up to four questions (B2B in Germany? Kleinunternehmer? only small or exempt invoices? total turnover in 2026 above €800,000?) and updates the result as you answer.
